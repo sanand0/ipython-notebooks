@@ -1,4 +1,6 @@
-A collection of iPython notebooks. Most are work in progress. Here are some that are reasonably complete.
+# IPython Notebooks
+
+A collection of IPython notebooks, most of them work in progress.
 
 - [Outlook Mail de-duplication](outlook-mail-deduplication.ipynb)
 - [LLM - Random numbers](llm-random-numbers.ipynb)
